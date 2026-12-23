@@ -1,0 +1,20 @@
+# Build & local binaries
+build/
+release/
+fnf_pc_preview
+preview.log
+
+# Copyrighted / extracted game & mod assets (NEVER commit!)
+*.apk
+android_assets/
+apk_inspect/
+temp_assets/
+vita_assets/
+assets/
+DDTO++_V10_RELEASE/
+
+# Backups & OS junk
+*.bak
+*.bak2
+*.ccp
+.DS_Store
